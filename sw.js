@@ -1,6 +1,6 @@
 // CostTracker service worker: always tries the internet first, so updates show straight away.
 // Falls back to the saved copy when offline. Your data (saved on the phone) is never touched.
-const CACHE = 'costtracker-v7';
+const CACHE = 'costtracker-v8';
 const CORE = ['./', './index.html', './support.js'];
 
 self.addEventListener('install', (e) => {
